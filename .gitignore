@@ -1,5 +1,6 @@
 .terraform/
 *.tfstate
+*.pem
 *.tfstate.backup
 crash.log
 *.tfvars
